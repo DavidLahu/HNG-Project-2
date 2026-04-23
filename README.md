@@ -4,7 +4,7 @@ A REST API for querying and searching profile data using structured filters or p
 
 ## Base URL
 
-https://<your-deployed-url>
+https://hng-project-2-production.up.railway.app
 
 ## Endpoints
 
